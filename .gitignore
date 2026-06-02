@@ -3,3 +3,10 @@
 Dataset/
 __pycache__/
 .ipynb_checkpoints/
+
+*.mp4
+*.h5
+*.npy
+Dataset/
+__pycache__/
+.ipynb_checkpoints/
